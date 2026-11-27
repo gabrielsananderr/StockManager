@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>StockManager - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Menu lateral -->
+    <nav class="sidebar">
+        <a href="#">Dashboard</a>
+        <a href="#">Produtos</a>
+        <a href="#">Entradas</a>
+        <a href="#">Retiradas</a>
+        <a href="#">Histórico</a>
+        <a href="index.html">Sair</a>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo">
+
+        <h1>STOCKMANAGER</h1>
+        <h2>Painel de controle</h2>
+        <p>Visão geral do estoque</p>
+
+        <!-- Indicadores do estoque -->
+        <div class="indicadores">
+
+            <div class="card">
+                <h3>Produtos cadastrados</h3>
+                <span>4</span>
+            </div>
+
+            <div class="card">
+                <h3>Unidades em estoque</h3>
+                <span>13</span>
+            </div>
+
+            <div class="card">
+                <h3>Estoque baixo</h3>
+                <span class="alerta">2</span>
+            </div>
+
+            <div class="card">
+                <h3>Produtos esgotados</h3>
+                <span class="perigo">1</span>
+            </div>
+
+        </div>
+
+        <!-- Tabela de produtos -->
+        <div class="estoque">
+
+            <h2>Estoque atual</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Quantidade</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Mouses</td>
+                        <td>10</td>
+                        <td class="normal">Normal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Teclados</td>
+                        <td>2</td>
+                        <td class="alerta">Estoque baixo</td>
+                    </tr>
+
+                    <tr>
+                        <td>Placas de vídeo</td>
+                        <td>1</td>
+                        <td class="alerta">Estoque baixo</td>
+                    </tr>
+
+                    <tr>
+                        <td>Placas-mãe</td>
+                        <td>0</td>
+                        <td class="perigo">Esgotado</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

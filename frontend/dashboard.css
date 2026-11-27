@@ -1,0 +1,117 @@
+/* Aparência geral da página */
+
+body {
+    background-color: #080D0A;
+    color: #00E676;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* Menu lateral */
+
+.sidebar {
+    background-color: #121C16;
+    width: 220px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+/* Links do menu */
+
+.sidebar a {
+    color: #9CAF9F;
+    text-decoration: none;
+    padding: 16px 20px;
+    font-size: 15px;
+}
+
+/* Efeito ao passar o mouse */
+
+.sidebar a:hover {
+    background-color: #203D2C;
+    color: #00E676;
+}
+
+/* Área principal */
+
+.conteudo {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+/* Organização dos indicadores */
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* Aparência dos cartões */
+
+.card {
+    background-color: #121C16;
+    border: 1px solid #263C2E;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.card h3 {
+    color: #9CAF9F;
+    font-size: 14px;
+}
+
+.card span {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Cores dos status */
+
+.normal {
+    color: #00E676;
+}
+
+.alerta {
+    color: #EAB308;
+}
+
+.perigo {
+    color: #EF4444;
+}
+
+/* Painel de estoque */
+
+.estoque {
+    background-color: #121C16;
+    border: 1px solid #263C2E;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Tabela de produtos */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #263C2E;
+}
+
+th {
+    color: #9CAF9F;
+}
+
+td {
+    color: #DCE8DF;
+}
